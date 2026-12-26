@@ -2,7 +2,7 @@
 
 Pronote+ is a free, open-source alternative interface for Pronote, the platform
 used daily by millions of French students, parents and teachers. It is built on
-[Pawnote](https://github.com/LiterateInk/Pawnote) and maintained by Gabriel Tieche.
+[Pawnote](https://github.com/LiterateInk/Pawnote) and maintained by Sejuo-Kajio.
 
 ## How to help
 
